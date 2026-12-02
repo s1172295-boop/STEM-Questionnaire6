@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STEM 形成性评价与学习动机调查问卷</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #f4f7fb;
+      color: #1e293b;
+      line-height: 1.6;
+      padding: 20px 12px 60px;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    .header {
+      background: linear-gradient(135deg, #0f4c81, #1d6fa5);
+      color: #fff;
+      padding: 28px 24px;
+      border-radius: 14px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 14px rgba(15, 76, 129, 0.15);
+    }
+    .header h1 { font-size: 22px; margin-bottom: 8px; }
+    .header p { font-size: 14px; opacity: 0.92; }
+    .tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .tab-btn {
+      flex: 1;
+      padding: 12px;
+      border: 2px solid #cbd5e1;
+      background: #fff;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #475569;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .tab-btn.active {
+      border-color: #0f4c81;
+      background: #0f4c81;
+      color: #fff;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      border: 1px solid #e2e8f0;
+    }
+    .module-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: #0f4c81;
+      border-left: 4px solid #f97316;
+      padding-left: 10px;
+      margin-bottom: 16px;
+    }
+    .question {
+      padding: 16px 0;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .question:last-child { border-bottom: none; }
+    .q-text {
+      font-size: 15px;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+    .q-tag {
+      display: inline-block;
+      font-size: 12px;
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-right: 6px;
+    }
+    .likert-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .anchor { font-size: 12px; color: #64748b; width: 72px; }
+    .anchor.right { text-align: right; }
+    .options {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex: 1;
+    }
+    .opt-label {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+      font-size: 13px;
+      color: #475569;
+    }
+    .opt-label input {
+      width: 20px;
+      height: 20px;
+      margin-top: 4px;
+      accent-color: #0f4c81;
+      cursor: pointer;
+    }
+    .submit-btn {
+      width: 100%;
+      padding: 15px;
+      background: #0f4c81;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .submit-btn:hover { background: #0a365c; }
+    .hidden
